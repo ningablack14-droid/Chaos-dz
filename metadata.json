@@ -1,0 +1,8 @@
+{
+  "name": "Remix Chaos DZ",
+  "description": "Algerian 1-to-4 player local multiplayer party games with 10 real-time mini-games, 20+ Algerian characters, outfits shop, tournaments, and Darija soundboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
